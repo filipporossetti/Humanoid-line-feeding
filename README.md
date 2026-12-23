@@ -1,6 +1,6 @@
 <div align="center">
 
-# humanoid-line-feeding
+# Humanoid-line-feeding
 
 Feasibility study of a humanoid robot feeding a production line, in a scanned digital twin.
 
