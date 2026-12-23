@@ -1,8 +1,8 @@
 <div align="center">
 
-# Humanoid Line Feeding: a simulation-based feasibility study
+# Can a Humanoid Keep Up with the Line?
 
-**Can a humanoid robot take over a manual line-feeding station in a real factory, and keep up with the line?**
+### A humanoid robot feeding a real production line, tested in a physics-accurate digital twin
 
 `NVIDIA Isaac Sim` · `PhysX` · `MuJoCo` · `Digital twin` · `Inverse kinematics` · `Motion planning` · `RGB-D perception` · `End-effector design`
 
